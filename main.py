@@ -1,2 +1,3 @@
 #comment
-print("hello world")
+nombre = "Hugito"
+print("hello world", nombre)
